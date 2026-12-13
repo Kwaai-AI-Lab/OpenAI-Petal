@@ -272,7 +272,7 @@ This knowledge directly informed KwaaiNet's design.
 ### For KwaaiNet Information
 
 - **GitHub:** https://github.com/Kwaai-AI-Lab/KwaaiNet
-- **Website:** https://kwaai.ai
+- **Website:** https://kwaai.org
 - **Twitter:** @KwaaiAI
 - **Discord:** discord.gg/kwaai
 

@@ -60,7 +60,7 @@
 ### Target User Journey (KwaaiNet Vision)
 
 ```
-00:00  User visits: kwaai.ai/join
+00:00  User visits: kwaai.org/join
 00:01  Clicks "Join Network"
 00:03  Chooses username
 00:05  Node appears on map ✅
@@ -520,7 +520,7 @@ impl KwaaiNetNode {
 
 ## 8. User Experience Design
 
-### 8.1 Landing Page (kwaai.ai/join)
+### 8.1 Landing Page (kwaai.org/join)
 
 ```
 ╔════════════════════════════════════════════════════╗

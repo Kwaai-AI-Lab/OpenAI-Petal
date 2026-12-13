@@ -258,7 +258,7 @@ All core features are **complete and stable**:
 
 
 
-The best way to support is to give us a ⭐ on [GitHub](https://github.com/KWAAI-ai-lab/paiassistant), [join the Kwaai community](https://www.kwaai.ai/home/sign-up), and connect with us on [slack](https://kwaaiailab.slack.com)!
+The best way to support is to give us a ⭐ on [GitHub](https://github.com/KWAAI-ai-lab/paiassistant), [join the Kwaai community](https://www.kwaai.org/join), and connect with us on [slack](https://kwaaiailab.slack.com)!
 
 
 ## 💾 Installation and Setup
